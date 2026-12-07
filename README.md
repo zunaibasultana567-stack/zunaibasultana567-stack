@@ -34,22 +34,35 @@
 
 ---
 
-### 🚀 Featured Projects
+### 🤖 AI Automation Projects (n8n)
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**WhatsApp AI Dental Chatbot**](https://github.com/zunaibasultana567-stack/whatsapp-ai-dental-chatbot) | AI agent on WhatsApp that answers patient questions and books appointments | n8n · Groq · WhatsApp API · Google Calendar |
+| [**AI Customer Order Support**](https://github.com/zunaibasultana567-stack/ai-customer-order-support) | Routes support requests, emails order status or logs tickets with AI-written replies | n8n · Groq · Google Sheets · Gmail |
+| [**AI Receptionist: Appointment Booking**](https://github.com/zunaibasultana567-stack/ai-receptionist-appointment-booking) | Webhook backend that checks free slots and books appointments | n8n · Google Calendar · Google Sheets |
+| [**AI Boutique Operations Assistant**](https://github.com/zunaibasultana567-stack/ai-boutique-operations-assistant) | Daily AI business brief from sales, payments, expenses and inventory, sent on WhatsApp | n8n · Groq · Google Sheets · Green API |
+
+---
+
+### 🚀 Web Projects
 
 | Project | What it is | Stack |
 |---|---|---|
 | [**Portfolio**](https://github.com/zunaibasultana567-stack/zunaiba-portfolio-new) | My personal portfolio with an AI assistant · [Live](https://zunaiba-portfolio-new.vercel.app) | Next.js · TypeScript |
 | [**Voyage Vista**](https://github.com/zunaibasultana567-stack/voyage-vista) | Travel booking website | Next.js · TypeScript |
+| [**Financial Tracker**](https://github.com/zunaibasultana567-stack/financial-tracker-app) | Budget, income and expense tracker with charts · [Live](https://financial-tracker-app-six.vercel.app) | React · Vite · Chart.js |
 | [**Habit Tracker**](https://github.com/zunaibasultana567-stack/habit-tracker-app) | Track daily habits and streaks | React · TypeScript · Vite · Tailwind |
 | [**Brew & Co**](https://github.com/zunaibasultana567-stack/Brew-and-co) | Coffee shop web app | JavaScript |
 
 ---
 
-### 🤖 AI Automation Work (n8n)
+### 📂 Other Projects
 
-- **WhatsApp chatbot** for a dental clinic: answers patient questions and handles bookings
-- **Instagram DM chatbot**: customer support and appointment booking through Instagram DMs
-- **Social media content agent**: turns a topic into LinkedIn post drafts, with human approval before publishing
+- [**StudyFlow**](https://github.com/zunaibasultana567-stack/studyflow-mobile-app-design): mobile app design for tracking study sessions · [Live](https://studyflow-mobile-app-design.vercel.app)
+- [**Structura Craft**](https://github.com/zunaibasultana567-stack/Structura-Craft): architecture & handicrafts platform · [Live](https://structura-craft.vercel.app)
+- [**Wellness Habit Website**](https://github.com/zunaibasultana567-stack/website-project): water intake, exercise and challenge tracking site
+- [**Portfolio v1**](https://github.com/zunaibasultana567-stack/zunaiba-portfolio): my first portfolio website · [Live](https://zunaiba-portfolio.vercel.app)
 
 ---
 
