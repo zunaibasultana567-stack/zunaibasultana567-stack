@@ -12,6 +12,13 @@
 
 ### 🛠️ Tech Stack
 
+**Creative**
+
+![Video Editing](https://img.shields.io/badge/Video_Editing-FF0050?style=flat-square&logo=youtube&logoColor=white)
+![AI Video & Image](https://img.shields.io/badge/AI_Video_&_Image_Generation-7B2FF7?style=flat-square&logo=openai&logoColor=white)
+
+**Development & Automation**
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -34,8 +41,6 @@
 | [**Portfolio**](https://github.com/zunaibasultana567-stack/zunaiba-portfolio-new) | My personal portfolio with an AI assistant · [Live](https://zunaiba-portfolio-new.vercel.app) | Next.js · TypeScript |
 | [**Voyage Vista**](https://github.com/zunaibasultana567-stack/voyage-vista) | Travel booking website | Next.js · TypeScript |
 | [**Habit Tracker**](https://github.com/zunaibasultana567-stack/habit-tracker-app) | Track daily habits and streaks | React · TypeScript · Vite · Tailwind |
-| [**StudyFlow**](https://github.com/zunaibasultana567-stack/studyflow-mobile-app-design) | Study-tracking app design | JavaScript |
-| [**Structura Craft**](https://github.com/zunaibasultana567-stack/Structura-Craft) | Architecture & handicrafts platform | JavaScript |
 | [**Brew & Co**](https://github.com/zunaibasultana567-stack/Brew-and-co) | Coffee shop web app | JavaScript |
 
 ---
